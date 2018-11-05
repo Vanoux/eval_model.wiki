@@ -8,19 +8,24 @@ L'outil doit être simple d'utilisation et complet.
 ## Cas d'utilisation
 ### En tant que visiteur : 
  - Je veux pouvoir m'inscrire
+ - Voir les liens public
 
 ### En tant qu'utilisateur :
  - Je veux pouvoir me connecter 
  - Je veux pouvoir éditer / supprimer mon profil
  - Je veux pouvoir créer / éditer / supprimer des posts
- - Je veux pouvoir créer / éditer / supprimer des offres de stages ou d'emplois
- - Je veux pouvoir créer / éditer / supprimer des demandes d'aides
- - Je veux pouvoir créer / éditer / supprimer des commentaires sur les posts / offres stages, emplois / demandes d'aides
- - Je veux pouvoir partager des posts / offres stages, emplois / demandes d'aides des autres utilisateurs
- - Je veux pouvoir m'abonner à d'autre profil
+   - Dans la catégorie Offres de stages ou d'emplois
+   - Dans la catégorie Demandes d'aides
+   - Dans la catégorie Événements
+   - Dans la catégorie Groupes
+ - Je veux pouvoir créer / éditer / supprimer des commentaires sur les posts
+ - Je veux pouvoir créer / éditer des groupes
+ - Je veux pouvoir partager des posts des autres utilisateurs
+ - Je veux pouvoir m'abonner à un ou plusieurs groupe(s)
 
 ### En tant qu'admin : 
  - Je veux pouvoir ajouter ou supprimer des catégories
  - Je veux pouvoir supprimer des commentaires
+ - Je veux pouvoir supprimer des groupes
  - Je veux pouvoir bannir un utilisateur
  
