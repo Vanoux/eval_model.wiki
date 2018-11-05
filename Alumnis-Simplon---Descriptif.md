@@ -8,9 +8,9 @@ L'outil doit être simple d'utilisation et complet.
 ## Cas d'utilisation
 ### En tant que visiteur : 
  - Je veux pouvoir m'inscrire
- - Je veux pouvoir me connecter
 
-### En tant qu'utilisateur : 
+### En tant qu'utilisateur :
+ - Je veux pouvoir me connecter 
  - Je veux pouvoir éditer / supprimer mon profil
  - Je veux pouvoir créer / éditer / supprimer des posts
  - Je veux pouvoir créer / éditer / supprimer des offres de stages ou d'emplois
