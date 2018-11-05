@@ -18,3 +18,9 @@ L'outil doit être simple d'utilisation et complet.
  - Je veux pouvoir créer / éditer / supprimer des commentaires sur les posts / offres stages, emplois / demandes d'aides
  - Je veux pouvoir partager des posts / offres stages, emplois / demandes d'aides des autres utilisateurs
  - Je veux pouvoir m'abonner à d'autre profil
+
+### En tant qu'admin : 
+ - Je veux pouvoir ajouter ou supprimer des catégories
+ - Je veux pouvoir supprimer des commentaires
+ - Je veux pouvoir bannir un utilisateur
+ - 
