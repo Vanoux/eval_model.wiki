@@ -23,4 +23,4 @@ L'outil doit être simple d'utilisation et complet.
  - Je veux pouvoir ajouter ou supprimer des catégories
  - Je veux pouvoir supprimer des commentaires
  - Je veux pouvoir bannir un utilisateur
- - 
+ 
